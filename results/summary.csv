@@ -1,0 +1,6 @@
+instance,difficulty,n_jobs,n_machines,LB,LPT,Best,Worst,Mean,Std,Gap_vs_LB(%),Improvement_vs_LPT(%),Mean_Time(s)
+inst1_easy,Easy,20,3,410,417,410,410,410,0.0,0.0,1.68,0.047
+inst2_moderate,Moderate,50,5,565,566,565,566,565.4,0.49,0.0,0.18,0.083
+inst3_difficult,Difficult,100,8,717,724,718,719,718.2,0.4,0.14,0.83,0.146
+inst4_difficult,Difficult,150,10,822,824,823,824,823.4,0.49,0.12,0.12,0.208
+inst5_verydiff,Very Difficult,200,15,740,747,742,744,743.1,0.54,0.27,0.67,0.272
